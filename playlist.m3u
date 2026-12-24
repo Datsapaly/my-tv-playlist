@@ -1,17 +1,17 @@
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV1.png",VTV1
-https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+https://vtvgolive-vtv02.vtvdigital.vn/CbHp-4iXDW34UuIvu1iAVQ/1798156366/hls/vtv/live/vtv1__vtv720p-h264/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV2.png",VTV2
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV3.png",VTV3
-http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+https://vtvgolive-vtv02.vtvdigital.vn/WbnCyEUB48-zfAOMDyNtSQ/1798156083/hls/vtv/live/vtv3__vtv720p-h264/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV4.png",VTV4
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV5.png",VTV5
-https://dethich.pw/vtv5/index.m3u8
+https://vtvgolive-vtv02.vtvdigital.vn/c3EL1RaxID1xxqFYaSa52Q/1798156239/hls/vtv/live/vtv5__vtv720p-h264/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV5.png",VTV5TNB
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV6.png",VTV6
-https://dethich.pw/vtv6/index.m3u8
+https://vtvgolive-ssaimh.vtvdigital.vn/gXj_mHpIF8MkJXLBX0P5iQ/1798120314/manifest/vtv6tt/playlist_720p.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV7.png",VTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV8.png"VTV8
