@@ -11,7 +11,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV5.png",VTV5TNB
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV6.png",VTV6
-https://vtvgolive-ssaimh.vtvdigital.vn/MoBsrYf9LYxzFOSIhhegbg/1798290905/manifest/vtv6tt/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6tt/playlist-pre_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV7.png",VTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Datsapaly/my-tv-playlist/main/VTV8.png"VTV8
